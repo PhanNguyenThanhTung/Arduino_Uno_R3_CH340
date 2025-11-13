@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=NetF1_1 Pin=-1
+Removed Pin From Net: NetName=USB_N Pin=-2
+Removed Pin From Net: NetName=USB_P Pin=-3
+Removed Pin From Net: NetName=GND Pin=-5
+Removed Pin From Net: NetName=GND Pin=-5
+Removed Pin From Net: NetName=GND Pin=-5
+Removed Pin From Net: NetName=GND Pin=-5
+Removed Pin From Net: NetName=GND Pin=-5
+Removed Pin From Net: NetName=GND Pin=-5
+Removed Pin From Net: NetName=GND Pin=-5
+Removed Member From Class: ClassName=Arduino_Design_Project Member=
+Added Component: Designator=USB1(USB Mini 5p DIP)
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001021"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "MiniUSB 5P DIP"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetF1_1 Pin=USB1-1
+Added Pin To Net: NetName=USB_N Pin=USB1-2
+Added Pin To Net: NetName=USB_P Pin=USB1-3
+Added Pin To Net: NetName=GND Pin=USB1-5
+Added Pin To Net: NetName=GND Pin=USB1-5
+Added Pin To Net: NetName=GND Pin=USB1-5
+Added Member To Class: ClassName=Arduino_Design_Project Member=Component USB1 USB Mini 5p DIP

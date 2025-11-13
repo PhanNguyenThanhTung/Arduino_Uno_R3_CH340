@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=NetL1_2 Pin=R3-1
+Removed Pin From Net: NetName=NetL2_2 Pin=R4-2
+Removed Member From Class: ClassName=Arduino_Design_Project Member=R3
+Removed Member From Class: ClassName=Arduino_Design_Project Member=R4
+Added Pin To Net: NetName=NetL1_2 Pin=U2-2
+Added Pin To Net: NetName=NetL2_2 Pin=U2-3

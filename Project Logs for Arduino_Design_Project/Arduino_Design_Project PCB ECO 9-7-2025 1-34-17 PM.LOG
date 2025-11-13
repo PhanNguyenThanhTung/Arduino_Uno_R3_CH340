@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=NetF1_1 Pin=USB1-22232
+Change Component Footprint: Designator=USB1 Old Footprint=USB Micro 5p SMD New Footprint=USB Micro 5p DIP
+Change Component Comment : Designator=USB1 Old Comment=USB Micro 5p SMD New Comment=USB Micro 5p DIP
+Change component parameters: Designator = "USB1" ("USB1"); Footprint = "USB Micro 5p SMD"; UniqueID = "\FCTQNVRE" ("\FCTQNVRE")
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005145"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten"; Value = "MicroUSB MK5P DIP"; VariantName = "[No Variations]"
+Added Component: Designator=USB?(USB Micro 5p DIP)
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH005145"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "MicroUSB MK5P DIP"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetF1_1 Pin=USB1-1
+Added Member To Class: ClassName=Arduino_Design_Project Member=Component USB? USB Micro 5p DIP
